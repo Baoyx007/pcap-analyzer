@@ -1,3 +1,5 @@
+
+
 Pcap Analyzer 
 ======
 
@@ -45,7 +47,7 @@ Install
 ---
 - Linux:
     - $ git clone https://github.com/Baoyx007/pcap-analyzer
-    - $ cd pcap-analyzer'
+    - $ cd pcap-analyzer
     - $ pip install -r requirements.txt
     - $ python app.py
     - View http://localhost:8080/
